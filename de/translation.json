@@ -123,7 +123,17 @@
       "deleteCertificateTitle": "Zertifikat löschen"
     },
     "addedToWallet": "Zur Data Wallet hinzugefügt",
-    "addToWallet": "Zur Data Wallet hinzufügen"
+    "addToWallet": "Zur Data Wallet hinzufügen",
+    "notAchieved": "Noch nicht erreicht",
+    "pagination": {
+      "label": "Seitennavigation Lernerfolge",
+      "currentPage": "Seite {{page}}, aktuelle Seite",
+      "goToPage": "Zu Seite {{page}} gehen",
+      "first": "Zur ersten Seite gehen",
+      "last": "Zur letzten Seite gehen",
+      "next": "Zur nächsten Seite gehen",
+      "previous": "Zur vorherigen Seite gehen"
+    }
   },
   "transcriptOfRecords": {
     "descriptionSupport": "Prima, Du hast schon eine Menge verifizierter Kurse! Wenn du dich für eine Universität bewirbst, kannst du ein PDF mit einer Liste deiner Leistungen anfordern. Bitte kontaktiere den {{orgDisplayName}} Support"
@@ -783,5 +793,6 @@
     "close": "Schließen",
     "send": "Senden"
   },
-  "onboardingInfoBtn": "Onboarding-Informationen"
+  "onboardingInfoBtn": "Onboarding-Informationen",
+  "opensInNewTab": "Öffnet in einem neuen Tab"
 }

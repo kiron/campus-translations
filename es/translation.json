@@ -125,7 +125,17 @@
       "deleteCertificateTitle": "Eliminar certificado"
     },
     "addedToWallet": "Añadido a tu cartera",
-    "addToWallet": "Añadir a tu cartera"
+    "addToWallet": "Añadir a tu cartera",
+    "notAchieved": "Aún no conseguido",
+    "pagination": {
+      "label": "Paginación del recorrido de aprendizaje",
+      "currentPage": "Página {{page}}, página actual",
+      "goToPage": "Ir a la página {{page}}",
+      "first": "Ir a la primera página",
+      "last": "Ir a la última página",
+      "next": "Ir a la página siguiente",
+      "previous": "Ir a la página anterior"
+    }
   },
   "transcriptOfRecords": {
     "descriptionSupport": "¡Estupendo, ya tiene muchos cursos verificados! Si está solicitando ingreso en una universidad, puede pedir un PDF con una lista de sus logros. Por favor contacte el soporte de {{orgDisplayName}}"
@@ -786,5 +796,6 @@
     "close": "Cerrar",
     "send": "Enviar"
   },
-  "onboardingInfoBtn": "Información de incorporación"
+  "onboardingInfoBtn": "Información de incorporación",
+  "opensInNewTab": "Se abre en una pestaña nueva"
 }

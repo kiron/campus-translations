@@ -122,7 +122,17 @@
       "deleteCertificateTitle": "Delete certificate"
     },
     "addToWallet": "Add to data wallet",
-    "addedToWallet": "Added to data wallet"
+    "addedToWallet": "Added to data wallet",
+    "notAchieved": "Not yet achieved",
+    "pagination": {
+      "label": "Learning journey pagination",
+      "currentPage": "Page {{page}}, current page",
+      "goToPage": "Go to page {{page}}",
+      "first": "Go to first page",
+      "last": "Go to last page",
+      "next": "Go to next page",
+      "previous": "Go to previous page"
+    }
   },
   "transcriptOfRecords": {
     "descriptionSupport": "Great, you already have a lot of verified courses! If you are applying for university you can request a PDF with a list of your achievements. Please contact {{orgDisplayName}} support"
@@ -757,5 +767,6 @@
     "close": "Close",
     "send": "Send"
   },
-  "onboardingInfoBtn": "Onboarding information"
+  "onboardingInfoBtn": "Onboarding information",
+  "opensInNewTab": "Opens in a new tab"
 }

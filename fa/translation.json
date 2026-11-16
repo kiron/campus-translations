@@ -131,7 +131,17 @@
       "deleteCertificateTitle": "حذف گواهینامه"
     },
     "addToWallet": "افزودن به کیف داده",
-    "addedToWallet": "به کیف داده اضافه شد"
+    "addedToWallet": "به کیف داده اضافه شد",
+    "notAchieved": "هنوز به دست نیامده",
+    "pagination": {
+      "label": "صفحه‌بندی مسیر یادگیری",
+      "currentPage": "صفحه {{page}}، صفحه فعلی",
+      "goToPage": "رفتن به صفحه {{page}}",
+      "first": "رفتن به صفحه اول",
+      "last": "رفتن به صفحه آخر",
+      "next": "رفتن به صفحه بعد",
+      "previous": "رفتن به صفحه قبل"
+    }
   },
   "transcriptOfRecords": {
     "descriptionSupport": "عالی! شما قبلاً دوره‌های تأییدشدهٔ زیادی دارید. اگر برای دانشگاه درخواست می‌دهید، می‌توانید یک PDF با لیست دستاوردهای خود درخواست کنید. لطفاً با پشتیبانی {{orgDisplayName}} تماس بگیرید"
@@ -790,5 +800,6 @@
   "program": {
     "createdBy": "ارائه‌شده توسط",
     "createdOthers": "دیگران"
-  }
+  },
+  "opensInNewTab": "در برگه جدید باز می‌شود"
 }

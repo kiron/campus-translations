@@ -123,7 +123,17 @@
       "deleteCertificateTitle": "Sertifikamı sil"
     },
     "addToWallet": "Data wallete ekle",
-    "addedToWallet": "Data wallete eklendi"
+    "addedToWallet": "Data wallete eklendi",
+    "notAchieved": "Henüz kazanılmadı",
+    "pagination": {
+      "label": "Öğrenme yolculuğu sayfalaması",
+      "currentPage": "Sayfa {{page}}, geçerli sayfa",
+      "goToPage": "{{page}}. sayfaya git",
+      "first": "İlk sayfaya git",
+      "last": "Son sayfaya git",
+      "next": "Sonraki sayfaya git",
+      "previous": "Önceki sayfaya git"
+    }
   },
   "transcriptOfRecords": {
     "descriptionSupport": "Harika, zaten çok fazla onaylanmış kursun var! Üniversiteye başvuruyorsan, başarılarının listesini içeren bir PDF talep edebilirsin. Lütfen {{orgDisplayName}} destek ile iletişime geç."
@@ -782,5 +792,6 @@
     "close": "Kapat",
     "send": "Gönder"
   },
-  "onboardingInfoBtn": "Oryantasyon bilgileri"
+  "onboardingInfoBtn": "Oryantasyon bilgileri",
+  "opensInNewTab": "Yeni sekmede açılır"
 }

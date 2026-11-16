@@ -86,7 +86,17 @@
       "deleteCertificateTitle": "حذف الشهادة"
     },
     "addedToWallet": "تمت الإضافة إلى data wallet",
-    "addToWallet": "أضف إلى data wallet"
+    "addToWallet": "أضف إلى data wallet",
+    "notAchieved": "لم يتم تحقيقه بعد",
+    "pagination": {
+      "label": "ترقيم صفحات رحلة التعلم",
+      "currentPage": "الصفحة {{page}}، الصفحة الحالية",
+      "goToPage": "الانتقال إلى الصفحة {{page}}",
+      "first": "الانتقال إلى الصفحة الأولى",
+      "last": "الانتقال إلى الصفحة الأخيرة",
+      "next": "الانتقال إلى الصفحة التالية",
+      "previous": "الانتقال إلى الصفحة السابقة"
+    }
   },
   "transcriptOfRecords": {
     "descriptionSupport": "عظيم، لديك بالفعل العديد من الدورات التدريبية التى تم التحقق منها! إذا كنت تقوم بالتقديم للجامعة تستطيع الآن طلب الحصول على ملف PDF يحتوي على قائمة بإنجازاتك. رجاءً قم بالتواصل مع {{orgDisplayName}} للدعم الإضافي"
@@ -900,5 +910,6 @@
     "close": "إغلاق",
     "send": "إرسال"
   },
-  "onboardingInfoBtn": "معلومات التسجيل"
+  "onboardingInfoBtn": "معلومات التسجيل",
+  "opensInNewTab": "يفتح في علامة تبويب جديدة"
 }
