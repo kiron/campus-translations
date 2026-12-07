@@ -53,7 +53,7 @@
   "noLearnersRegistered": "No learners registered yet",
   "OK": "OK",
   "certificateBtn": "Download attendance confirmation",
-  "joinInfoCTA": "Meeting access opens 15 minutes early and closes 90 minutes after start time.",
+  "joinInfoCTA": "Meeting access opens 15 minutes early and closes when the session ends.",
   "addToCalendar": "Add to Calendar",
   "notifyRegisteredLearners": "Send a notification e-mail to all current participants?",
   "registrationClosed": "Registration closed",
