@@ -45,5 +45,16 @@
         "login": "Acceder"
     },
     "accessibility": "Accesibilidad",
-    "imprint": "Aviso legal"
+    "imprint": "Aviso legal",
+    "mobileHandoff": {
+        "title": "¿Continuar en la app de Kiron?",
+        "question": "La app de Kiron quiere iniciar sesión como {{0}}.",
+        "warning": "Continúe solo si abrió esta página desde la app de Kiron en este dispositivo. Después se cerrará su sesión en el navegador.",
+        "cancel": "Cancelar",
+        "confirm": "Continuar a la app",
+        "error": "No se pudo abrir la app. Por favor, inténtelo de nuevo.",
+        "framed": "Por su seguridad, esta página no se puede usar dentro de otro sitio web. Inicie sesión de nuevo desde la app de Kiron.",
+        "return": "Abriendo la app de Kiron. Si no ocurre nada, use el botón de abajo.",
+        "returnButton": "Volver a la app"
+    }
 }

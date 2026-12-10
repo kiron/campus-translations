@@ -45,5 +45,16 @@
     "passwordChangedTitle": "Parola değiştirildi!",
     "login": "Oturum aç"
   },
-  "accessibility": "Erişilebilirlik"
+  "accessibility": "Erişilebilirlik",
+  "mobileHandoff": {
+    "title": "Kiron uygulamasında devam edilsin mi?",
+    "question": "Kiron uygulaması {{0}} olarak giriş yapmak istiyor.",
+    "warning": "Yalnızca bu sayfayı bu cihazdaki Kiron uygulamasından açtıysan devam et. Ardından tarayıcıdaki oturumun kapatılacak.",
+    "cancel": "İptal",
+    "confirm": "Uygulamaya devam et",
+    "error": "Uygulama açılamadı. Lütfen tekrar dene.",
+    "framed": "Güvenliğin için bu sayfa başka bir web sitesinin içinde kullanılamaz. Lütfen girişi Kiron uygulamasından yeniden başlat.",
+    "return": "Kiron uygulaması açılıyor. Hiçbir şey olmazsa aşağıdaki düğmeyi kullan.",
+    "returnButton": "Uygulamaya dön"
+  }
 }

@@ -45,5 +45,16 @@
     "passwordChangedTitle": "Password changed!",
     "login": "Login"
   },
-  "accessibility": "Accessibility"
+  "accessibility": "Accessibility",
+  "mobileHandoff": {
+    "title": "Continue in the Kiron app?",
+    "question": "The Kiron app wants to sign in as {{0}}.",
+    "warning": "Only continue if you opened this page from the Kiron app on this device. You will be logged out of the browser afterwards.",
+    "cancel": "Cancel",
+    "confirm": "Continue to the app",
+    "error": "Could not open the app. Please try again.",
+    "framed": "For your security, this page cannot be used inside another website. Please start the login again from the Kiron app.",
+    "return": "Opening the Kiron app. If nothing happens, use the button below.",
+    "returnButton": "Return to the app"
+  }
 }
